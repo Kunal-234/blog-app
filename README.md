@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 **QuickBlog** — Full-stack AI-assisted blog with admin dashboard
 
 - **Description:** QuickBlog is a full-stack blog application (React + Express + MongoDB) with an admin dashboard, comments moderation, image uploads (ImageKit), and AI-assisted content generation (Gemini).
@@ -127,8 +126,3 @@ npm run dev
 Give a ⭐️ if this project helped you!
 
 ***
-=======
-# blog-app
-
-A brief description of what this project does and who it's for.
->>>>>>> 99504339d0e62c6f26497f1b14010319131fa58b
