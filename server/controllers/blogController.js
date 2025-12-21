@@ -71,7 +71,7 @@ export const getAllBlogs = async (req, res) => {
 export const getBlogById = async (req, res) => {
     try {
         const { blogId } = req.params;
-        const blog = await Blog.findById({ blogId })
+        const blog = await Blog.findById(blogId)
         if (!blog) {
             res.json({
                 success: false,
@@ -153,7 +153,7 @@ export const getBlogComments = async (req, res) => {
 
         res.json({
             success: true,
-            message: comments
+            comments
         })
     } catch (error) {
         res.json({
